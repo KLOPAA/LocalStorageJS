@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <div id="titulo">
+            Menu principal
+        </div>
+        <div id="btn">
+            <button id="botao">login</button>
+        </div>
+    </header>
+    <div id="modal" class="modal">
+        <div id="form">
+            <label>Nome</label>
+            <input type="text" id="nome" oninput=nome()>
+            <label>E-mail</E-mail></label>
+            <input type="text" id="email" oninput=email()>
+            <label>Tel</label>
+            <input type="text" id="tel"  maxlength="16" oninput=tel()>
+            <label>CPF</label>
+            <input type="text" id="cpf"  maxlength="14" oninput=cpf()>
+            <label>Senha</label>
+            <input type="text" id="senha"  maxlength="20" oninput=senha()>
+            
+            <button id="confirmar" onclick=botao()>Confirmar</button>
+        </div>
+    </div>
+    <script src="java.js"></script>
+</body>
+
+</html>
